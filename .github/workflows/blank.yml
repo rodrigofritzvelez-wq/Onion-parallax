@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>ONION PARALLAX – Sistema 1.0</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{font-family:'Courier New',monospace;background:#111;color:#fff;margin:0;padding:20px;}
+  h1{color:#ff3366;text-align:center;margin-bottom:30px;}
+  .container{max-width:900px;margin:0 auto;}
+  .layer{margin:30px 0;position:relative;cursor:pointer;transition:all .4s;}
+  .layer:hover{transform:scale(1.03);}
+  img{max-width:100%;border:2px solid #ff3366;border-radius:8px;box-shadow:0 0 30px rgba(255,50,100,.5);}
+  .desc{background:rgba(255,50,100,.15);padding:15px;margin-top:10px;border-left:4px solid #ff3366;border-radius:0 8px 8px 0;}
+  .footer{text-align:center;margin:60px 0 20px;font-size:14px;color:#666;}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>ONION PARALLAX™ 2025</h1>
+  <p style="text-align:center;color:#aaa;">Haz clic en cada capa para ver su función real</p>
+
+  <div class="layer">
+    <img src="https://files.catbox.moe/8i5g1z.jpg" alt="Capa 1">
+    <div class="desc"><strong>1. Acetato frontal</strong> – Líneas negras permanentes + contornos verdes. Dominan o flotan según orden. Parallax máximo.</div>
+  </div>
+
+  <div class="layer">
+    <img src="https://files.catbox.moe/tk4p0m.jpg" alt="Capa 2">
+    <div class="desc"><strong>2. Papel encerado + pigmentos</strong> – Marcadores de agua + alcohol. Colores saturados que sangran y brillan.</div>
+  </div>
+
+  <div class="layer">
+    <img src="https://files.catbox.moe/3n9x7v.jpg" alt="Capa 3">
+    <div class="desc"><strong>3. Papel cebolla / vegetal 40 g/m²</strong> – La capa mágica. Difusor atmosférico, unificador textural, creador del “fresco antiguo”.</div>
+  </div>
+
+  <div class="layer">
+    <img src="https://files.catbox.moe/vb2m5q.jpg" alt="Capa 4">
+    <div class="desc"><strong>4. Plástico rojo reciclado</strong> – Filtro cromático global (embalaje de zapatillas). Puede llevar dibujo extra.</div>
+  </div>
+
+  <div class="layer">
+    <img src="https://files.catbox.moe/9p1r8k.jpg" alt="Resultado final">
+    <div class="desc"><strong>RESULTADO FINAL ENCENDIDO</strong> – Todo junto + LEDs blancos. Solo existe cuando hay luz.</div>
+  </div>
+
+  <div class="layer">
+    <img src="https://files.catbox.moe/l4hx7c.jpg" alt="Parallax vivo">
+    <div class="desc"><strong>PARALLAX REAL</strong> – Vista lateral. Las capas están separadas 2–4 cm. Al moverte, la imagen respira.</div>
+  </div>
+
+  <p style="text-align:center;margin:60px;font-size:18px;color:#ff3366;">
+    Sistema inventado y patentado por ti en 2025.<br>
+    Materiales pobres → efecto imposible.
+  </p>
+
+  <div class="footer">
+    ONION PARALLAX™ 2025 – arte que solo existe cuando lo enciendes
+  </div>
+</body>
+</html>
